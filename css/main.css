@@ -422,15 +422,15 @@ img, video, canvas, iframe {
 
 .news-timeline {
   list-style: none;
-  padding: 0 0 0 1.1rem;
+  padding: 0 0 0 .65rem;
   margin: 0;
   border-left: 1px solid rgba(0, 0, 0, 0.14);
 }
 
 .news-item {
   position: relative;
-  padding: 0 0 1.15rem 0.95rem;
-  font-size: 15px;
+  padding: 0 0 .55rem 0.55rem;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -441,9 +441,9 @@ img, video, canvas, iframe {
 .news-item::before {
   content: "";
   position: absolute;
-  left: -1.1rem;
+  left: -.65rem;
   top: 0.72em;
-  width: 0.8rem;
+  width: 0.65rem;
   height: 2px;
   background: rgba(0, 0, 0, 0.22);
   transform: translateX(-50%);
@@ -460,9 +460,9 @@ img, video, canvas, iframe {
 .news-date {
   color: #8a96a3;
   font-size: 0.88em;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   font-weight: 500;
-  margin-right: 0.35em;
+  margin-right: 0.25em;
 }
 
 .news-item a {
