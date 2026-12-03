@@ -13,7 +13,6 @@ INCLUDES = ROOT / "includes"
 PAGES: dict[str, str] = {
     "index.html": "about",
     "publications.html": "publications",
-    "research.html": "research",
 }
 
 START_RE = re.compile(r"<!--\s*@include-start\s+(\S+)(?:\s+(\w+))?(?:\s+(\w+))?\s*-->")
