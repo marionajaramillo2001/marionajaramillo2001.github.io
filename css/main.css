@@ -420,30 +420,6 @@ img, video, canvas, iframe {
   margin: 0 0 1.25rem;
 }
 
-/* About: current work as three highlighted threads */
-.content p.about-lead {
-  margin-bottom: .5rem;
-}
-
-.content .section ul.about-threads {
-  list-style: none;
-  padding: 0;
-  margin: .2rem 0 1.1rem;
-  display: grid;
-  gap: .6rem;
-}
-
-.content .section ul.about-threads li {
-  background: var(--soft);
-  border-radius: 8px;
-  padding: .6rem .9rem;
-  margin: 0;
-}
-
-.about-threads b {
-  color: var(--accent);
-}
-
 .news-timeline {
   list-style: none;
   padding: 0 0 0 1.1rem;
