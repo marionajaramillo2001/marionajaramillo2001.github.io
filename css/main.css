@@ -751,17 +751,17 @@ img, video, canvas, iframe {
 
 .pub-list .paper-card {
   display: grid;
-  grid-template-columns: minmax(120px, 168px) minmax(0, 1fr);
-  gap: 1.15rem;
-  align-items: center;
-  margin: 1.25rem 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .7rem;
+  align-items: start;
+  margin: 1.8rem 0 2.2rem;
   padding: 0;
 }
 
 .paper-thumb {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   width: 100%;
 }
 
@@ -773,7 +773,8 @@ img, video, canvas, iframe {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 148px;
+  max-height: 300px;
+  padding: 6px;
   object-fit: contain;
   object-position: center;
   border-radius: 4px;
@@ -950,13 +951,13 @@ img, video, canvas, iframe {
   }
 
   .paper-thumb {
-    max-width: 320px;
-    margin: 0 auto;
+    max-width: 100%;
+    margin: 0;
   }
 
   .paper-thumb img {
     width: 100%;
-    max-width: 320px;
+    max-width: 100%;
     height: auto;
     max-height: none;
     object-fit: contain;
